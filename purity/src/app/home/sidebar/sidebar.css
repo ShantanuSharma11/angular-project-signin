@@ -1,0 +1,32 @@
+.icon-box {
+    background-color:white; /* Blue background, change as needed */
+    width: 30px;
+    height: 30px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px; /* Optional: rounded corners */
+    margin-right: 8px;
+  }
+
+  .icon-box i {
+    color: #4FD1C5;
+    font-size: 16px;
+  }
+  .nav li:hover
+  {
+      background-color: white;
+      border-radius: 15px;
+  }
+  .help
+  {
+    background-color: #4FD1C5;
+
+  }
+  .help i
+  {
+    
+    height: 30px;
+    width: 30px;
+    border-radius: 12px;
+  }
