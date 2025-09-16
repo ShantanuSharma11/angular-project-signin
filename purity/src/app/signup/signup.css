@@ -1,0 +1,106 @@
+
+
+    .navbar-brand {
+      font-weight: bold;
+      color: white !important;
+    }
+
+    .nav-link {
+      color: white !important;
+      font-weight: 500;
+    }
+
+    .btn-download {
+      background: white;
+      color: #42C2B8;
+      font-weight: 600;
+      border-radius: 25px;
+      padding: 6px 18px;
+    }
+
+    .btn-download:hover {
+      background: #f8f9fa;
+      color: #2c8c84;
+    }
+    .upper .row
+    {
+        gap:15px;
+    }
+    .upper .row .col
+    {
+        height: 50px;
+        width: 40px;
+        border-radius: 15px;
+        text-align: center;
+        border: 1px solid #E2E8F0;
+    }
+    .upper .row .col i
+    {
+        line-height: 50px;
+        font-size: 25px;
+    }
+    .color1
+    {
+       color: #A0AEC0;
+
+    }
+    .form-check-input:checked {
+    background-color: #4FD1C5;
+    border-color: #4FD1C5;
+}
+
+/* Optional: focus shadow when toggled */
+.form-check-input:focus {
+    border-color: #4FD1C5;
+    box-shadow: 0 0 0 0.25rem rgba(79, 209, 197, 0.4);
+}
+.contain
+{
+  height:100vh;
+  
+}
+
+.signup {
+  position: absolute;
+  top: 60%; /* vertically center (adjust as needed) */
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1); /* smooth shadow */
+}
+
+.signup .form-control {
+  border-radius: 8px;
+  padding: 10px;
+  border: 1px solid #E2E8F0;
+}
+
+.signup button {
+  border-radius: 8px;
+  font-weight: 600;
+  padding: 10px;
+  background-color: #4FD1C5;
+  border: none;
+}
+@media (max-width: 768px) {
+  .signup {
+    width: 90%;
+    padding: 15px;
+  }
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+.img
+{
+  height:20px;
+  width: 20px;
+
+  
+}
